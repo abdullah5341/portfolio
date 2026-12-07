@@ -4,6 +4,10 @@ import { StaggerGroup, StaggerItem } from "./Stagger";
 
 const highlights = [
   {
+    label: "Research Focus",
+    value: "Quantum ML & reliable medical AI",
+  },
+  {
     label: "Core Stack",
     value: ".NET & SQL Server",
   },
@@ -27,14 +31,15 @@ export default function About() {
       <div className="grid gap-10 md:grid-cols-3">
         <Reveal delay={0.1} className="md:col-span-2">
           <p className="text-base leading-relaxed text-muted md:text-lg">
-            I&apos;m a Full Stack Developer based in Karachi, Pakistan, with
-            strong expertise in .NET and SQL Server, and hands-on experience
-            across React, Flutter, Next.js, and Angular. Alongside
-            development, I&apos;ve worked as an Implementation Consultant,
-            collaborating directly with international clients on requirement
-            gathering, product deployment, and issue resolution. I care about
-            building scalable architectures, managing state efficiently, and
-            shipping reliable, user-centric applications.
+            I&apos;m a software engineer based in Karachi, Pakistan, with strong
+            expertise in .NET and SQL Server and hands-on experience across
+            Angular, React, Next.js and Flutter. I&apos;ve also worked as an
+            Implementation Consultant with international clients on
+            requirements, deployment and issue resolution. Now I&apos;m
+            pursuing an M.Sc. in Information Systems at INTI International
+            University and building toward a PhD, researching quantum machine
+            learning and reliable medical AI: systems that stay useful, and
+            honest, when the stakes are human.
           </p>
         </Reveal>
 
@@ -42,7 +47,7 @@ export default function About() {
           {highlights.map((item) => (
             <StaggerItem
               key={item.label}
-              className="rounded-xl border border-border bg-surface px-4 py-3 transition-colors hover:border-accent/40"
+              className="spot rounded-xl border border-border bg-surface px-4 py-3 transition-colors hover:border-accent/40"
             >
               <p className="font-mono text-xs uppercase tracking-wide text-accent">
                 {item.label}

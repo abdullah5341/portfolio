@@ -13,30 +13,50 @@ export default function Projects() {
         <SectionHeading eyebrow="Work" title="Projects" />
       </Reveal>
 
-      <StaggerGroup className="grid gap-5 sm:grid-cols-2">
-        {projects.map((project) => (
-          <motion.div
-            key={project.title}
-            variants={item}
-            whileHover={{ y: -4 }}
-            transition={{ duration: 0.2 }}
-            className="group relative overflow-hidden rounded-xl border border-border bg-surface p-5 transition-colors hover:border-accent/40"
-          >
-            <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-accent/0 via-accent/0 to-accent-2/0 opacity-0 transition-opacity duration-300 group-hover:from-accent/5 group-hover:to-accent-2/5 group-hover:opacity-100" />
+      <StaggerGroup className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {projects.map((project, i) => {
+          const featured = i === 0;
+          return (
+            <motion.div
+              key={project.title}
+              variants={item}
+              whileHover={{ y: -4 }}
+              transition={{ duration: 0.2 }}
+              className={`spot group flex flex-col justify-between gap-6 overflow-hidden rounded-2xl border bg-surface p-6 transition-colors hover:border-accent/40 ${
+                featured
+                  ? "border-accent/30 sm:col-span-2 lg:row-span-1"
+                  : "border-border"
+              }`}
+            >
+              <div className="flex items-start justify-between gap-3">
+                <span
+                  className={`rounded-full border px-2.5 py-0.5 font-mono text-[11px] ${
+                    featured
+                      ? "border-accent-3/40 bg-accent-3/10 text-accent-3"
+                      : "border-border bg-surface-2 text-accent-2"
+                  }`}
+                >
+                  {featured ? "★ Featured · " : ""}
+                  {project.kind}
+                </span>
+                <span className="whitespace-nowrap font-mono text-xs text-muted">
+                  {project.start}
+                </span>
+              </div>
 
-            <div className="relative flex items-start justify-between gap-3">
-              <h3 className="text-base font-medium text-foreground">
-                {project.title}
-              </h3>
-              <span className="whitespace-nowrap font-mono text-xs text-muted">
-                {project.start}
-              </span>
-            </div>
-            <p className="relative mt-2 text-sm text-muted">
-              {project.stack}
-            </p>
-          </motion.div>
-        ))}
+              <div>
+                <h3
+                  className={`font-display font-semibold text-foreground ${
+                    featured ? "text-2xl" : "text-lg"
+                  }`}
+                >
+                  {project.title}
+                </h3>
+                <p className="mt-2 text-sm text-muted">{project.stack}</p>
+              </div>
+            </motion.div>
+          );
+        })}
       </StaggerGroup>
     </section>
   );

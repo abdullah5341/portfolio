@@ -4,10 +4,10 @@ import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useState } from "react";
 
 const roles = [
-  "Full Stack Developer",
-  ".NET Developer",
-  "React Engineer",
-  "Next.js Builder",
+  "Software Engineer",
+  "Quantum ML Researcher",
+  "Reliable Medical AI",
+  ".NET · Angular · Next.js",
 ];
 
 export default function RotatingRole() {
@@ -29,7 +29,7 @@ export default function RotatingRole() {
           animate={{ y: 0, opacity: 1 }}
           exit={{ y: -24, opacity: 0 }}
           transition={{ duration: 0.45, ease: [0.21, 0.47, 0.32, 0.98] }}
-          className="absolute left-0 top-0 whitespace-nowrap bg-gradient-to-r from-accent to-accent-2 bg-clip-text text-transparent"
+          className="absolute left-0 top-0 whitespace-nowrap bg-gradient-to-r from-accent via-accent-2 to-accent-3 bg-clip-text text-transparent"
         >
           {roles[index]}
         </motion.span>

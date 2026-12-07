@@ -14,7 +14,7 @@ export default function Skills() {
         {skillGroups.map((group) => (
           <StaggerItem
             key={group.label}
-            className="rounded-xl border border-border bg-surface p-5 transition-colors hover:border-accent-2/40"
+            className="spot rounded-xl border border-border bg-surface p-5 transition-colors hover:border-accent-2/40"
           >
             <p className="mb-3 font-mono text-xs uppercase tracking-wide text-accent-2">
               {group.label}
