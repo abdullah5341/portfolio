@@ -17,7 +17,7 @@ export default function Experience() {
             delay={Math.min(i * 0.08, 0.4)}
             className="group relative mb-10 last:mb-0"
           >
-            <span className="absolute -left-[31px] mt-1.5 h-3 w-3 rounded-full border-2 border-accent bg-background transition-shadow group-hover:shadow-[0_0_12px_2px_rgba(94,234,212,0.5)]" />
+            <span className="absolute -left-[31px] mt-1.5 h-3 w-3 rounded-full border-2 border-accent bg-background transition-shadow group-hover:shadow-[0_0_12px_2px_rgba(34,211,238,0.5)]" />
 
             <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
               <h3 className="text-lg font-medium text-foreground">

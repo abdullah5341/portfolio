@@ -14,7 +14,7 @@ export default function Education() {
         {education.map((item) => (
           <StaggerItem
             key={item.degree}
-            className="flex flex-col gap-1 rounded-xl border border-border bg-surface p-5 transition-colors hover:border-accent/40 sm:flex-row sm:items-center sm:justify-between"
+            className="flex flex-col gap-1 spot rounded-xl border border-border bg-surface p-5 transition-colors hover:border-accent/40 sm:flex-row sm:items-center sm:justify-between"
           >
             <div>
               <h3 className="text-base font-medium text-foreground">

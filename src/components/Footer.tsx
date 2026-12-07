@@ -22,6 +22,12 @@ export default function Footer() {
           >
             LinkedIn
           </a>
+          <a href={personal.github} target="_blank" rel="noopener noreferrer" className="hover:text-accent">
+            GitHub
+          </a>
+          <a href={personal.orcid} target="_blank" rel="noopener noreferrer" className="hover:text-accent">
+            ORCID
+          </a>
           <a href="#top" className="hover:text-accent">
             Back to top
           </a>

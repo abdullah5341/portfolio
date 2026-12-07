@@ -5,11 +5,11 @@ import { useState } from "react";
 
 const links = [
   { href: "#about", label: "About" },
+  { href: "#research", label: "Research" },
   { href: "#skills", label: "Skills" },
   { href: "#experience", label: "Experience" },
   { href: "#projects", label: "Projects" },
   { href: "#education", label: "Education" },
-  { href: "#certifications", label: "Certifications" },
   { href: "#contact", label: "Contact" },
 ];
 
@@ -26,15 +26,15 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 border-b border-border/80 bg-background/80 backdrop-blur-md">
       <motion.div
         style={{ scaleX: progress }}
-        className="absolute bottom-0 left-0 h-[2px] w-full origin-left bg-gradient-to-r from-accent to-accent-2"
+        className="absolute bottom-0 left-0 h-[2px] w-full origin-left bg-gradient-to-r from-accent via-accent-2 to-accent-3"
       />
 
-      <nav className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
+      <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
         <a
           href="#top"
           className="font-mono text-sm font-semibold tracking-tight text-foreground"
         >
-          Abdullah<span className="text-accent">.</span>Mahmood
+          <span className="text-accent-3">|</span>abdullah<span className="text-accent-3">⟩</span>
         </a>
 
         <ul className="hidden items-center gap-7 md:flex">

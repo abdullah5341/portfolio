@@ -1,13 +1,15 @@
 export const personal = {
   name: "Abdullah Mahmood",
-  title: "Full Stack Developer",
+  title: "Software Engineer & Quantum ML Researcher",
   location: "Karachi, Pakistan",
   phone: "+92 302 2005341",
   email: "abdullahmahmood12004@gmail.com",
   linkedin: "https://www.linkedin.com/in/abdullah-mahmood-592328273/",
-  github: "",
+  github: "https://github.com/abdullah5341",
+  orcid: "https://orcid.org/0009-0003-3538-4438",
+  orcidId: "0009-0003-3538-4438",
   about:
-    "Full Stack Developer with strong expertise in .NET and SQL Server, and hands-on experience in React, Flutter, Next.js, and Angular. Also worked as an Implementation Consultant, collaborating with international clients for requirement gathering, product deployment, and issue resolution. Skilled in building scalable architectures, managing state efficiently, and delivering reliable, user-centric applications.",
+    "Software engineer by day, researcher by ambition. I build scalable .NET, SQL Server and Angular products for international clients, and I'm pursuing research at the edge of quantum machine learning and reliable medical AI: models that are not only accurate, but honest about what they don't know.",
 };
 
 export const skillGroups = [
@@ -22,6 +24,16 @@ export const skillGroups = [
   {
     label: "Backend & Data",
     skills: [".NET", "Node.js", "Express.js", "SQL Server", "RESTful APIs"],
+  },
+  {
+    label: "Research",
+    skills: [
+      "Quantum Machine Learning",
+      "Variational Circuits",
+      "Reliable AI",
+      "Uncertainty & Calibration",
+      "Medical AI",
+    ],
   },
   {
     label: "Tools & Practices",
@@ -116,6 +128,14 @@ export type EducationItem = {
 
 export const education: EducationItem[] = [
   {
+    degree: "M.Sc. Information Systems",
+    institute: "INTI International University",
+    location: "Nilai, Malaysia",
+    start: "Aug 2026",
+    end: "Aug 2027 (expected)",
+    detail: "Research track: quantum ML & reliable medical AI",
+  },
+  {
     degree: "Bachelor's Degree, Computer and Information Systems",
     institute: "NED University of Engineering and Technology",
     location: "Karachi, Pakistan",
@@ -141,6 +161,7 @@ export const education: EducationItem[] = [
 
 export type Project = {
   title: string;
+  kind: string;
   stack: string;
   start: string;
   end: string;
@@ -149,36 +170,42 @@ export type Project = {
 export const projects: Project[] = [
   {
     title: "Smart Inventory and Demand Forecasting",
+    kind: "Data / ML",
     stack: "Data-driven inventory forecasting system",
     start: "Jul 2025",
     end: "Present",
   },
   {
     title: "Trend Analyzer",
+    kind: "E-commerce",
     stack: "Shopify Development",
     start: "Jun 2025",
     end: "Jul 2025",
   },
   {
     title: "Netflix Clone",
+    kind: "Frontend",
     stack: "React JS, Redux, HTML, CSS, API",
     start: "Mar 2024",
     end: "Present",
   },
   {
     title: "Football Club Website",
+    kind: "Full stack",
     stack: "PHP, SQLite, JavaScript, HTML, CSS",
     start: "May 2023",
     end: "Jul 2023",
   },
   {
     title: "Mini Car Game",
+    kind: "Game dev",
     stack: "Pygame",
     start: "Aug 2022",
     end: "Sep 2022",
   },
   {
     title: "Grocery Store App",
+    kind: "Mobile",
     stack: "JavaScript, Android Studio",
     start: "May 2021",
     end: "Jul 2021",
@@ -217,4 +244,43 @@ export const certifications: Certification[] = [
     issuer: "Udemy",
     date: "Jun – Jul 2023",
   },
+];
+
+export const researchFocus = [
+  {
+    icon: "ψ",
+    title: "Quantum Machine Learning",
+    blurb:
+      "Can variational quantum circuits and quantum kernels earn their place on small, noisy, high-stakes datasets, and where do they honestly beat classical baselines?",
+    topics: [
+      "Variational quantum classifiers",
+      "Quantum kernel methods",
+      "Noise-aware training",
+      "Fair classical-vs-quantum benchmarking",
+    ],
+  },
+  {
+    icon: "±",
+    title: "Reliable Medical AI",
+    blurb:
+      "Clinical AI must know when it doesn't know. I study how to make predictions calibrated, uncertainty-aware, explainable and safe to defer to a human.",
+    topics: [
+      "Uncertainty quantification & calibration",
+      "Selective prediction / abstention",
+      "Robustness & failure analysis",
+      "Explainability for clinicians",
+    ],
+  },
+];
+
+export const researchQuestions = [
+  "Can quantum-enhanced models give useful, well-calibrated predictions when clinical data is scarce?",
+  "How should a medical AI signal 'I'm not sure', and when should it hand the case to a human?",
+  "What evidence (benchmarks, audits, explanations) is enough to call a clinical model trustworthy?",
+];
+
+export const researchStatus = [
+  { label: "Now", value: "M.Sc. Information Systems, INTI (Malaysia)" },
+  { label: "Next", value: "PhD in quantum ML / trustworthy medical AI" },
+  { label: "Always", value: "Shipping production software while I research" },
 ];

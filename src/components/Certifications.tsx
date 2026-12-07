@@ -14,7 +14,7 @@ export default function Certifications() {
         {certifications.map((cert) => (
           <StaggerItem
             key={cert.title}
-            className="flex items-start gap-3 rounded-xl border border-border bg-surface p-4 transition-colors hover:border-accent/40"
+            className="flex items-start gap-3 spot rounded-xl border border-border bg-surface p-4 transition-colors hover:border-accent/40"
           >
             <span className="mt-1 text-accent">✓</span>
             <div>
